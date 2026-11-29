@@ -1,5 +1,5 @@
 # shell
-command = /Users/alexiusbelov/.nix-profile/bin/fish
+command = /bin/zsh -l -c 'exec /Users/alexiusbelov/.nix-profile/bin/fish'
 shell-integration = fish
 shell-integration-features = true
 
@@ -34,7 +34,6 @@ background-opacity = 0.9
 background-blur = 30
 selection-background = #414647
 selection-foreground = cell-foreground
-
 # custom-shader = focused-split-frame.glsl
 custom-shader-animation = false
 
@@ -53,4 +52,5 @@ theme = Gruvbox Material
 
 # other
 copy-on-select = clipboard
+mouse-shift-capture = never
 unfocused-split-opacity = 1

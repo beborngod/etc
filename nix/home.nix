@@ -18,6 +18,7 @@
     glow
 
     helix
+
     imhex
     lldb
     lua-language-server
@@ -48,8 +49,6 @@
     protobuf
     typst
 
-    direnv
-    nix-direnv
     nushell
 
     ripgrep
@@ -78,4 +77,10 @@
   xdg.configFile."jjui/config.toml".source = ../jjui/config.toml;
 
   programs.home-manager.enable = true;
+
+  programs.direnv = {
+    enable = true;
+    nix-direnv.enable = true;
+    config.global.hide_env_diff = true;
+  };
 }
