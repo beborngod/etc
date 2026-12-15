@@ -76,6 +76,11 @@
   xdg.configFile."helix".source = ../helix;
   xdg.configFile."jjui/config.toml".source = ../jjui/config.toml;
 
+  targets.darwin = {
+    linkApps.enable = false;
+    copyApps.enable = true;
+  };
+
   programs.home-manager.enable = true;
 
   programs.direnv = {
